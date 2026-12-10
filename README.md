@@ -69,6 +69,6 @@ The input field and history support real-time syntax highlighting for:
 
 ## Credits
 
-- [Федоров Вадим](https://github.com/Istj52) (Interactive TUI (`tui`) & File Storage (`storageService`))
+- [Федоров Вадим](https://github.com/chuvash-paladin) (Interactive TUI (`tui`) & File Storage (`storageService`))
 - [Ахмедов Барат](https://github.com/baratahmedov43-collab) (SQL Parsing Engine & Request Handling (`requestHandler`))
 - [Цаплин Сергей](https://github.com/derzelenevskiy) (Database Core (`db`))
